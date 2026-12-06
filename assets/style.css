@@ -1,0 +1,95 @@
+
+/* SMARTBIZ - PREMIUM WHITE & ROSE GOLD */
+
+.stApp {
+    background: #FFFCFD !important;
+    color: #292329 !important;
+}
+
+/* Main page */
+.main .block-container {
+    max-width: 1450px;
+    padding: 2.5rem 3rem;
+}
+
+/* All text */
+.stApp p,
+.stApp label,
+.stApp span,
+.stApp li,
+.stApp small,
+.stMarkdown {
+    color: #292329;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: #FFF0F2 !important;
+    border-right: 1px solid #E8C5B8;
+}
+
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] span,
+section[data-testid="stSidebar"] label {
+    color: #292329 !important;
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+    color: #38272D !important;
+    font-weight: 700;
+}
+
+/* Buttons */
+.stButton button {
+    background: #C98983 !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 10px !important;
+    padding: 0.6rem 1.2rem;
+}
+
+.stButton button:hover {
+    background: #AD706D !important;
+    color: white !important;
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background: white !important;
+    border: 1px solid #E8C5B8;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 16px rgba(201,137,131,0.10);
+}
+
+[data-testid="stMetricValue"],
+[data-testid="stMetricLabel"] {
+    color: #38272D !important;
+}
+
+/* Input boxes */
+.stTextInput input,
+.stTextArea textarea {
+    background: white !important;
+    color: #292329 !important;
+    border: 1px solid #D9B4AE !important;
+    border-radius: 9px !important;
+}
+
+/* Data tables */
+[data-testid="stDataFrame"] {
+    background: white !important;
+    border: 1px solid #E8C5B8;
+    border-radius: 12px;
+}
+
+/* Dividers */
+hr {
+    border-color: #E8C5B8 !important;
+}
+
+/* Links */
+a {
+    color: #A85F68 !important;
+}

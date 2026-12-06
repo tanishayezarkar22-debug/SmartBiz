@@ -1,0 +1,18 @@
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Private API keys and secrets
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Temporary files
+.DS_Store
+*.log
+
+# IDE settings
+.vscode/
